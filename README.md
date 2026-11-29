@@ -1,4 +1,4 @@
-# Dungeon Descent — Legacy Copy
+# Dungeon Descent (legacy copy)
 
 > **Earlier portfolio copy.** The [current Dungeon Descent repository](https://github.com/DarianRobert/Dungeon-Descent) contains the original team commit history and is the version linked from my portfolio. This repository is retained as an older snapshot.
 
